@@ -1,8 +1,9 @@
 ---
 import { foto, srcset } from '../lib/data.js';
-interface Props { id: string; alt?: string; sizes?: string; eager?: boolean; class?: string; vergroot?: boolean; bijschrift?: string }
-const { id, alt: altIn = '', sizes = '(max-width: 760px) 100vw, 50vw', eager = false, class: cls, vergroot = false, bijschrift } = Astro.props;
-// Alle foto's zijn met AI (Gemini) gemaakt: het EU-pictogram komt via CSS in de hoek (zie global.css)
+interface Props { id: string; alt?: string; sizes?: string; eager?: boolean; class?: string; vergroot?: boolean; ai?: boolean; bijschrift?: string }
+const { id, alt: altIn = '', sizes = '(max-width: 760px) 100vw, 50vw', eager = false, class: cls, vergroot = false, bijschrift, ai = false } = Astro.props;
+// Alle foto's zijn met AI (Gemini) gemaakt. Met ai komt het EU-pictogram via CSS in de hoek (zie global.css);
+// dat gebeurt alleen bij de grote receptfoto, niet op elke foto.
 const alt = altIn ? `${altIn} (gemaakt met AI)` : '';
 ---
 <img
@@ -13,7 +14,7 @@ const alt = altIn ? `${altIn} (gemaakt met AI)` : '';
   width="960"
   height="1286"
   alt={alt}
-  data-ai
+  data-ai={ai ? '' : undefined}
   loading={eager ? 'eager' : 'lazy'}
   fetchpriority={eager ? 'high' : undefined}
   decoding="async"

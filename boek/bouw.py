@@ -120,7 +120,7 @@ class Book:
     def add(self, cls, inner, style='', anker=None):
         side = 'right' if self.n % 2 == 1 else 'left'
         ident = ' id="%s"' % anker if anker else ''
-        if inner.startswith('<img'):  # paginavullende foto, met Gemini gemaakt
+        if cls == 'cover':  # alle foto's zijn met Gemini gemaakt; het pictogram staat alleen op de omslag
             inner += '<div class="ai-merk"><img src="%s" alt="Gemaakt met AI"></div>' % AI_ICOON
         self.pages.append('<section%s class="page %s %s" style="%s">%s</section>' % (ident, side, cls, style, inner))
         return len(self.pages)

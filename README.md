@@ -12,7 +12,7 @@ Dit project is gemaakt met hulp van AI:
 - **Foto's**: gegenereerd met [Gemini](https://gemini.google.com) (Google). Het zijn geen foto's van echt gekookte gerechten, maar een impressie van hoe het gerecht eruit kan zien. De prompt per foto staat in `boek/fotoprompts.json`.
 - **Code**: de website, de scripts en de opmaak van het boek zijn met Claude geschreven. Commits die Claude maakte hebben Florian als auteur en Claude als committer en co-auteur (`Co-Authored-By`).
 
-Op de site en in de pdf staat op elke foto het [EU-pictogram voor AI-inhoud](https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content) (het rondje met "AI", `public/ai.svg`), en ook bij de uitleg over AI in het voorwoord.
+Op de site (bij de grote receptfoto, in de footer en in het voorwoord) en in de pdf (op de omslag en in het voorwoord) staat het [EU-pictogram voor AI-inhoud](https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content) (het rondje met "AI", `public/ai.svg`).
 
 Zie je een fout in een recept? Laat het weten via kookboek@fldr.nl of open een issue.
 
