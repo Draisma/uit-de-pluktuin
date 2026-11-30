@@ -199,13 +199,13 @@ const jsonld = !isMenu && {
   @media (max-width: 900px) {
     .recept { grid-template-columns: 1fr; padding-top: 0; }
     .recept-foto { margin: 0 calc(var(--gutter) * -1); }
-    .recept-foto figure { position: static; border-radius: 0; aspect-ratio: 4 / 3.4; }
+    .recept-foto figure { position: relative; border-radius: 0; aspect-ratio: 4 / 3.4; }
     .recept-foto :global(img) { height: 100%; object-fit: cover; }
   }
   @media print {
     .recept { display: block; padding: 0; }
     .recept-foto { float: right; width: 32%; margin: 0 0 12px 20px; }
-    .recept-foto figure { position: static; }
+    .recept-foto figure { position: relative; }
     h1 { font-size: 26pt; }
     .kolommen { grid-template-columns: 0.8fr 1.2fr !important; gap: 18px; }
     .ingredienten, .tip { background: none; border: 1px solid #ccc; }

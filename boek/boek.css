@@ -121,3 +121,11 @@ a.te, .tocch h4 a { color: inherit; text-decoration: none; }
 .back .backcard { position: absolute; left: 40mm; right: 40mm; bottom: 40mm; padding: 9mm; text-align: center; background: rgba(251, 247, 239, .95); border-radius: 2mm; }
 .backcard p { font-family: 'Playfair'; font-style: italic; font-size: 12pt; line-height: 1.45; margin: 4mm 0 0; color: #3e352e; }
 .backcard .colofon { font-family: 'Inter', sans-serif; font-size: 6.5pt; line-height: 1.6; letter-spacing: .04em; color: #7a6e63; margin-top: 5mm; }
+
+/* EU-pictogram "AI" op elke foto, in de buitenhoek onderaan */
+.ai-merk { position: absolute; bottom: 9mm; width: 8mm; height: 8mm; border-radius: 50%; box-shadow: 0 0 0 .4mm rgba(255, 255, 255, .85); }
+.page.left .ai-merk { left: 9mm; }
+.page.right .ai-merk { right: 9mm; }
+.ai-merk img { display: block; width: 100%; height: 100%; }
+.prose h3.ai-kop { display: flex; align-items: center; gap: 2mm; }
+.prose h3.ai-kop img { width: 4.2mm; height: 4.2mm; }

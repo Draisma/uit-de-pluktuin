@@ -17,6 +17,8 @@ DATA = os.path.join(HIER, '..', 'src', 'data')
 RECEPTEN = json.load(open(os.path.join(DATA, 'recepten.json')))
 EETCLUB = json.load(open(os.path.join(DATA, 'eetclub.json')))
 BOEK = json.load(open(os.path.join(DATA, 'boek.json')))
+# EU-pictogram voor AI-inhoud (zelfde bestand als op de site); komt op elke foto en bij 'Gemaakt met AI'
+AI_ICOON = 'file://' + os.path.abspath(os.path.join(HIER, '..', 'public', 'ai.svg'))
 
 TINT = {'lente': '#e8f0dc', 'zomer': '#f8e8d4', 'herfst': '#f4e1d8', 'favorieten': '#dde7ee', 'zoet': '#f6e0e5', 'eetclub': '#dfe9e2'}
 
@@ -118,6 +120,8 @@ class Book:
     def add(self, cls, inner, style='', anker=None):
         side = 'right' if self.n % 2 == 1 else 'left'
         ident = ' id="%s"' % anker if anker else ''
+        if inner.startswith('<img'):  # paginavullende foto, met Gemini gemaakt
+            inner += '<div class="ai-merk"><img src="%s" alt="Gemaakt met AI"></div>' % AI_ICOON
         self.pages.append('<section%s class="page %s %s" style="%s">%s</section>' % (ident, side, cls, style, inner))
         return len(self.pages)
 
@@ -212,7 +216,7 @@ def voorwoord():
     ai = v.get('over_ai')
     if ai:
         # In het boek zonder de openingszin: de rest van de uitleg past nog op de voorwoordpagina
-        o += '<h3>%s</h3><div class="ai">%s</div>' % (E(ai['titel']), ''.join('<p>%s</p>' % E(a) for a in ai['alineas'][1:]))
+        o += '<h3 class="ai-kop"><img src="%s" alt="">%s</h3><div class="ai">%s</div>' % (AI_ICOON, E(ai['titel']), ''.join('<p>%s</p>' % E(a) for a in ai['alineas'][1:]))
     o += '<p class="sign">%s</p></div>' % E(v['slot'])
     return o
 

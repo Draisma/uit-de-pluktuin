@@ -14,6 +14,7 @@ on:
     paths:
       - 'src/data/**'
       - 'public/fotos/**'
+      - 'public/ai.svg'
       - 'boek/**'
       - '.github/workflows/pdf-naar-r2.yml'
   workflow_dispatch:
