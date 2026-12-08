@@ -6767,7 +6767,56 @@
   "slug": "paprika-pompoensoep"
  },
  {
-  "pagina": 267,
+  "pagina": 265,
+  "foto": "farfalle-met-gerookte-zalmsaus",
+  "titel": "Farfalle met gerookte-zalmsaus",
+  "ondertitel": "met broccoli en rucola",
+  "seizoen": "favorieten",
+  "tags": [
+   "Gezinsmaaltijd",
+   "Huiskeuken"
+  ],
+  "personen": "Voor 4 personen",
+  "meta": [
+   "ca. 20 minuten"
+  ],
+  "intro": "Een snelle pasta voor doordeweeks: broccoli en snippers gerookte zalm in een romige saus van crème fraîche, met een frisse rucolasalade ernaast. De broccoli en de pasta koken na elkaar in dezelfde pan.",
+  "ingredienten": [
+   {
+    "titel": "Pasta en saus",
+    "items": [
+     "400 g farfalle",
+     "300 g broccoli, in kleine roosjes",
+     "2 rode uien",
+     "200 ml crème fraîche",
+     "200 g gerookte-zalmsnippers",
+     "5 el olijfolie",
+     "peper en zout"
+    ]
+   },
+   {
+    "titel": "Salade",
+    "items": [
+     "150 g rucola",
+     "½ el citroensap"
+    ]
+   }
+  ],
+  "bereiding": [
+   "Breng een grote pan water met zout aan de kook. Kook de broccoliroosjes 2 minuten, schep ze eruit met een schuimspaan en spoel ze koud af, zodat ze knapperig en groen blijven.",
+   "Kook de farfalle in hetzelfde water in 10-12 minuten beetgaar.",
+   "Snipper intussen de uien en fruit ze in 2 el olijfolie in een steelpan ca. 2 minuten zachtjes.",
+   "Roer de crème fraîche en een scheutje water erdoor. Voeg de zalm en de broccoli toe en warm alles 5 minuten zachtjes door. Breng op smaak met peper en eventueel zout (de zalm is al zout).",
+   "Meng de rucola in een kom met 1 el olijfolie, het citroensap en een snuf zout.",
+   "Giet de pasta af en schep de rest van de olie erdoor, met peper en zout. Verdeel over warme borden, schep de saus erover en serveer met de rucolasalade."
+  ],
+  "serveertip": null,
+  "tip": "Rasp er wat citroenschil over vlak voor het serveren: dat maakt de romige saus lekker fris.",
+  "hoofdstuk": "favorieten",
+  "slug": "farfalle-met-gerookte-zalmsaus"
+ },
+ {
+  "pagina": 269,
   "foto": "rabarbersiroop",
   "titel": "Rabarbersiroop",
   "ondertitel": "met munt",
@@ -6807,7 +6856,7 @@
   "slug": "rabarbersiroop"
  },
  {
-  "pagina": 269,
+  "pagina": 271,
   "foto": "rabarbercompote",
   "titel": "Rabarbercompote",
   "ondertitel": "met gember en munt",
@@ -6846,7 +6895,7 @@
   "slug": "rabarbercompote"
  },
  {
-  "pagina": 271,
+  "pagina": 273,
   "foto": "rabarber-aardbeiencrumble",
   "titel": "Rabarber-aardbeiencrumble",
   "ondertitel": "",
@@ -6893,7 +6942,7 @@
   "slug": "rabarber-aardbeiencrumble"
  },
  {
-  "pagina": 273,
+  "pagina": 275,
   "foto": "brownies",
   "titel": "Brownies",
   "ondertitel": "het basisrecept",
@@ -6937,7 +6986,7 @@
   "slug": "brownies"
  },
  {
-  "pagina": 275,
+  "pagina": 277,
   "foto": "tiramisu",
   "titel": "Tiramisu",
   "ondertitel": "de klassieker",
@@ -6980,7 +7029,7 @@
   "slug": "tiramisu"
  },
  {
-  "pagina": 277,
+  "pagina": 279,
   "foto": "kruidnoten",
   "titel": "Kruidnoten",
   "ondertitel": "pepernoten uit eigen oven",
@@ -7022,7 +7071,7 @@
   "slug": "kruidnoten"
  },
  {
-  "pagina": 287,
+  "pagina": 289,
   "foto": "salade-van-veldsla-winterpostelein-en-andijvie",
   "titel": "Salade van veldsla, winterpostelein en andijvie",
   "ondertitel": "met peer, gorgonzola en walnoten",
@@ -7068,7 +7117,7 @@
   "slug": "salade-van-veldsla-winterpostelein-en-andijvie"
  },
  {
-  "pagina": 289,
+  "pagina": 291,
   "foto": "bio-kippendijen-uit-de-oven",
   "titel": "Bio kippendijen uit de oven",
   "ondertitel": "met pompoen, winterwortel, rode ui en salie",
@@ -7108,7 +7157,7 @@
   "slug": "bio-kippendijen-uit-de-oven"
  },
  {
-  "pagina": 291,
+  "pagina": 293,
   "foto": "gestoofde-palmkool-en-andijvie",
   "titel": "Gestoofde palmkool en andijvie",
   "ondertitel": "met knoflook, peper en citroen",
@@ -7143,7 +7192,7 @@
   "slug": "gestoofde-palmkool-en-andijvie"
  },
  {
-  "pagina": 293,
+  "pagina": 295,
   "foto": "romige-orzo",
   "titel": "Romige orzo",
   "ondertitel": "met Parmezaan, citroen en salieboter",
