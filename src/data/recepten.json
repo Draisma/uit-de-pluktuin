@@ -7008,7 +7008,57 @@
   "slug": "farfalle-met-gerookte-zalmsaus"
  },
  {
-  "pagina": 275,
+  "pagina": 273,
+  "foto": "wortel-linzensoep",
+  "titel": "Wortel-linzensoep",
+  "ondertitel": "met curry, crème fraîche en naanbrood",
+  "seizoen": "favorieten",
+  "tags": [
+   "Soep",
+   "Indiaas"
+  ],
+  "personen": "Voor 4 personen",
+  "meta": [
+   "ca. 35 minuten"
+  ],
+  "intro": "Een vullende winterse soep die vooral uit de kast komt: winterpeen gaar gekookt in een milde Indiase currysaus, glad gepureerd met tomaat, en daarna de bruine linzen erdoor voor wat stevigheid. Met een schep crème fraîche, verse koriander en gegrild naanbrood ernaast is het een complete maaltijd.",
+  "ingredienten": [
+   {
+    "titel": "Soep",
+    "items": [
+     "3 winterpenen, in plakjes",
+     "1 ui, gesnipperd",
+     "2 el plantaardige olie",
+     "1 pot Indiase currysaus (400 ml)",
+     "1 pak gezeefde tomaten (250 g)",
+     "1 blik bruine linzen (400 g), uitgelekt",
+     "peper en zout"
+    ]
+   },
+   {
+    "titel": "Erbij",
+    "items": [
+     "100 ml crème fraîche",
+     "een flinke bos verse koriander",
+     "240 g knoflook-koriandernaanbrood"
+    ]
+   }
+  ],
+  "bereiding": [
+   "Verhit de olie in een soeppan en bak de ui en de plakjes winterpeen 3-4 minuten.",
+   "Schenk de currysaus erbij. Vul de lege pot met water, schud hem om zodat de laatste saus loskomt en giet ook dat in de pan. Laat ca. 15 minuten koken tot de wortel gaar is.",
+   "Roer de gezeefde tomaten erdoor en pureer de soep met de staafmixer.",
+   "Voeg de linzen toe, laat nog 3 minuten doorkoken en breng op smaak met peper en zout.",
+   "Grill intussen het naanbrood in een grillpan.",
+   "Schep de soep in kommen, geef elke kom een schep crème fraîche en wat koriander, en zet het naanbrood erbij."
+  ],
+  "serveertip": null,
+  "tip": "De soep kan een dag van tevoren gemaakt worden en is ook goed in te vriezen. Warm hem dan rustig op.",
+  "hoofdstuk": "favorieten",
+  "slug": "wortel-linzensoep"
+ },
+ {
+  "pagina": 277,
   "foto": "rabarbersiroop",
   "titel": "Rabarbersiroop",
   "ondertitel": "met munt",
@@ -7048,7 +7098,7 @@
   "slug": "rabarbersiroop"
  },
  {
-  "pagina": 277,
+  "pagina": 279,
   "foto": "rabarbercompote",
   "titel": "Rabarbercompote",
   "ondertitel": "met gember en munt",
@@ -7087,7 +7137,7 @@
   "slug": "rabarbercompote"
  },
  {
-  "pagina": 279,
+  "pagina": 281,
   "foto": "rabarber-aardbeiencrumble",
   "titel": "Rabarber-aardbeiencrumble",
   "ondertitel": "",
@@ -7134,7 +7184,7 @@
   "slug": "rabarber-aardbeiencrumble"
  },
  {
-  "pagina": 281,
+  "pagina": 283,
   "foto": "brownies",
   "titel": "Brownies",
   "ondertitel": "het basisrecept",
@@ -7178,7 +7228,7 @@
   "slug": "brownies"
  },
  {
-  "pagina": 283,
+  "pagina": 285,
   "foto": "tiramisu",
   "titel": "Tiramisu",
   "ondertitel": "de klassieker",
@@ -7221,7 +7271,7 @@
   "slug": "tiramisu"
  },
  {
-  "pagina": 285,
+  "pagina": 287,
   "foto": "kruidnoten",
   "titel": "Kruidnoten",
   "ondertitel": "pepernoten uit eigen oven",
@@ -7263,7 +7313,7 @@
   "slug": "kruidnoten"
  },
  {
-  "pagina": 295,
+  "pagina": 297,
   "foto": "salade-van-veldsla-winterpostelein-en-andijvie",
   "titel": "Salade van veldsla, winterpostelein en andijvie",
   "ondertitel": "met peer, gorgonzola en walnoten",
@@ -7309,7 +7359,7 @@
   "slug": "salade-van-veldsla-winterpostelein-en-andijvie"
  },
  {
-  "pagina": 297,
+  "pagina": 299,
   "foto": "bio-kippendijen-uit-de-oven",
   "titel": "Bio kippendijen uit de oven",
   "ondertitel": "met pompoen, winterwortel, rode ui en salie",
@@ -7349,7 +7399,7 @@
   "slug": "bio-kippendijen-uit-de-oven"
  },
  {
-  "pagina": 299,
+  "pagina": 301,
   "foto": "gestoofde-palmkool-en-andijvie",
   "titel": "Gestoofde palmkool en andijvie",
   "ondertitel": "met knoflook, peper en citroen",
@@ -7384,7 +7434,7 @@
   "slug": "gestoofde-palmkool-en-andijvie"
  },
  {
-  "pagina": 301,
+  "pagina": 303,
   "foto": "romige-orzo",
   "titel": "Romige orzo",
   "ondertitel": "met Parmezaan, citroen en salieboter",
