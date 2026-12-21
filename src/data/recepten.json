@@ -7058,6 +7058,55 @@
   "slug": "tomatensoep"
  },
  {
+  "pagina": null,
+  "foto": "parelcouscous-garnalen-courgette",
+  "titel": "Parelcouscous",
+  "ondertitel": "met garnalen, courgette en citroen",
+  "seizoen": "favorieten",
+  "tags": [
+   "Hoofdgerecht",
+   "Huiskeuken"
+  ],
+  "personen": "Voor 3 personen",
+  "meta": [
+   "ca. 30 minuten",
+   "wok of hapjespan"
+  ],
+  "intro": "Snel en fris doordeweeks gerecht: parelcouscous gekookt in bouillon, gebakken garnalen en courgette met tijm, rode peper en citroen, en op het laatst een handvol rucola erdoor.",
+  "ingredienten": [
+   {
+    "titel": null,
+    "items": [
+     "250 g parelcouscous",
+     "600 ml groentebouillon",
+     "1½ rode ui",
+     "2 tenen knoflook",
+     "¾ rode peper",
+     "¾ citroen",
+     "9 takjes verse tijm",
+     "1½ courgette",
+     "240 g garnalen",
+     "60 g rucola",
+     "2 el olijfolie",
+     "1 el zonnebloemolie",
+     "peper, zout"
+    ]
+   }
+  ],
+  "bereiding": [
+   "Maak de bouillon. Snipper de ui en snijd de knoflook fijn. Haal de zaadjes uit de rode peper en snijd hem fijn. Rasp de schil van de citroen en pers hem uit. Ris de tijmblaadjes van de takjes en snijd de courgette in blokjes.",
+   "Verhit 1 el olijfolie in een pan met deksel en bak de parelcouscous al roerend 1 minuut op middelhoog vuur. Giet de bouillon erbij, zet het vuur laag en laat afgedekt 13-15 minuten koken. Giet af als dat nodig is, roer de korrels los en laat zonder deksel uitstomen.",
+   "Verhit intussen de rest van de olijfolie in een wok of hapjespan en roerbak de garnalen 3 minuten op middelhoog vuur. Schep ze uit de pan en houd ze apart.",
+   "Verhit de zonnebloemolie in dezelfde pan en fruit de ui, knoflook en rode peper 2 minuten op middellaag vuur. Voeg de courgette, tijm en citroenrasp toe, breng op smaak met peper en zout en bak 6 minuten.",
+   "Doe de garnalen met hun bakvocht terug in de pan, voeg 1½ el citroensap toe, breng op smaak en verwarm nog 1 minuut. Zet het vuur uit, scheur de rucola klein en schep hem samen met de parelcouscous door de groente.",
+   "Verdeel over de borden en besprenkel naar smaak met nog wat citroensap."
+  ],
+  "serveertip": null,
+  "tip": "Dep vochtige garnalen eerst droog, dan kleuren ze mooi bruin. Wordt rucola in de warme pan te bitter naar je smaak, strooi hem dan pas op het bord over het gerecht.",
+  "hoofdstuk": "favorieten",
+  "slug": "parelcouscous-garnalen-courgette"
+ },
+ {
   "pagina": 277,
   "foto": "rabarbersiroop",
   "titel": "Rabarbersiroop",
